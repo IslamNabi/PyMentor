@@ -1,6 +1,6 @@
 # src/rag_pipeline.py
 from langchain_openai import ChatOpenAI
-from langchain.schema import HumanMessage, SystemMessage
+from langchain_core.messages import HumanMessage, SystemMessage
 from src.retriever import DocumentRetriever
 from src.llm_config import CHAT_MODEL, MAX_TOKENS, TEMPERATURE
 
